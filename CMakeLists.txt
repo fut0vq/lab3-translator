@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 4.0)
 project(lab3_translator)
 
-set(CMAKE_CXX_STANDARD 14)
+set(CMAKE_CXX_STANDARD 17)
 
 include_directories(${CMAKE_SOURCE_DIR})
 include_directories(gtest)
@@ -22,6 +22,7 @@ add_executable(run_tests
         gtest/gtest.h
         tests/test_main.cpp
         includes/tstack.h
+        includes/token.h
         includes/translator.h
         tests/test_translator.cpp
         tests/test_stack.cpp)
